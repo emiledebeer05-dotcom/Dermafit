@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dermafit+ Free Giveaway</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+    }
+
+    /* ── Header ── */
+    .hero {
+      width: 100%;
+      display: block;
+    }
+
+    .hero img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ── Form section ── */
+    .form-section {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    .form-section h2 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+      color: #1a1a1a;
+    }
+
+    .form-section h2 span {
+      color: #1d5c3a;
+    }
+
+    .form-section p.subtitle {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 36px;
+    }
+
+    .form-group {
+      margin-bottom: 24px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+    }
+
+    label .required {
+      color: #1d5c3a;
+      margin-left: 2px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1.5px solid #d4d4d4;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: #1a1a1a;
+      background: #fff;
+      transition: border-color 0.2s;
+      appearance: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="tel"]:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #1d5c3a;
+      box-shadow: 0 0 0 3px rgba(29, 92, 58, 0.12);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+
+    .select-wrapper {
+      position: relative;
+    }
+
+    .select-wrapper::after {
+      content: '▾';
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: #1d5c3a;
+      font-size: 1rem;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      background: #1d5c3a;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .submit-btn:hover {
+      background: #164a2e;
+    }
+
+    .submit-btn:active {
+      transform: scale(0.99);
+    }
+
+    .divider {
+      width: 48px;
+      height: 4px;
+      background: #1d5c3a;
+      border-radius: 2px;
+      margin-bottom: 24px;
+    }
+
+    /* ── Success message ── */
+    .success-msg {
+      display: none;
+      background: #eaf4ee;
+      border: 1.5px solid #1d5c3a;
+      border-radius: 8px;
+      padding: 20px 24px;
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.95rem;
+      color: #1d5c3a;
+      font-weight: 600;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.8rem;
+      color: #aaa;
+      border-top: 1px solid #eee;
+    }
+
+    @media (max-width: 520px) {
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .form-section h2 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero / Header -->
+  <header class="hero">
+    <img src="Asset folder/Landingpage 2.jpg" alt="Dermafit+ Free Giveaway – Win products worth over R2500" />
+  </header>
+
+  <!-- Giveaway Entry Form -->
+  <section class="form-section">
+    <div class="divider"></div>
+    <h2>Enter the <span>Giveaway</span></h2>
+    <p class="subtitle">Fill in the form below for your chance to win 3 luxury skin-science essentials worth over R2500. All fields are required.</p>
+
+    <form id="giveawayForm" novalidate>
+
+      <div class="form-group">
+        <label for="why">Why should we pick you? <span class="required">*</span></label>
+        <textarea
+          id="why"
+          name="why"
+          placeholder="Tell us why you deserve to win…"
+          required
+        ></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="location">Where are you based? <span class="required">*</span></label>
+        <div class="select-wrapper">
+          <select id="location" name="location" required>
+            <option value="" disabled selected>Select your city / province</option>
+            <option>Gauteng</option>
+            <option>Western Cape</option>
+            <option>KwaZulu-Natal</option>
+            <option>Eastern Cape</option>
+            <option>Limpopo</option>
+            <option>Mpumalanga</option>
+            <option>North West</option>
+            <option>Free State</option>
+            <option>Northern Cape</option>
+            <option>Outside South Africa</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="source">Where did you hear about us? <span class="required">*</span></label>
+        <div class="select-wrapper">
+          <select id="source" name="source" required>
+            <option value="" disabled selected>Select an option</option>
+            <option>Instagram</option>
+            <option>Facebook</option>
+            <option>TikTok</option>
+            <option>Friend or family</option>
+            <option>Google search</option>
+            <option>In-store</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group two-col">
+        <div>
+          <label for="firstName">First name <span class="required">*</span></label>
+          <input type="text" id="firstName" name="firstName" placeholder="Jane" required />
+        </div>
+        <div>
+          <label for="lastName">Last name <span class="required">*</span></label>
+          <input type="text" id="lastName" name="lastName" placeholder="Doe" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email address <span class="required">*</span></label>
+        <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone number <span class="required">*</span></label>
+        <input type="tel" id="phone" name="phone" placeholder="+27 82 000 0000" required />
+      </div>
+
+      <button type="submit" class="submit-btn">Enter the Giveaway</button>
+
+      <div class="success-msg" id="successMsg">
+        Thank you for entering! We'll be in touch if you're our lucky winner. ✨
+      </div>
+
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2026 Dermafit+ Skin Science. All rights reserved.
+  </footer>
+
+  <script>
+    const form = document.getElementById('giveawayForm');
+    const successMsg = document.getElementById('successMsg');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      if (!form.checkValidity()) {
+        // Trigger native browser validation UI
+        const firstInvalid = form.querySelector(':invalid');
+        if (firstInvalid) {
+          firstInvalid.reportValidity();
+          firstInvalid.focus();
+        }
+        return;
+      }
+
+      // Replace this block with your actual form submission (API / Formspree / etc.)
+      form.style.opacity = '0.5';
+      form.style.pointerEvents = 'none';
+      successMsg.style.display = 'block';
+      successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  </script>
+
+</body>
+</html>
