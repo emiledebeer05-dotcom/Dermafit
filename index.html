@@ -314,11 +314,7 @@
         });
 
         if (response.ok) {
-          form.reset();
-          form.style.opacity = '0.5';
-          form.style.pointerEvents = 'none';
-          successMsg.style.display = 'block';
-          successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          window.location.href = 'thankyou.html';
         } else {
           const data = await response.json();
           const msg = data.errors ? data.errors.map(e => e.message).join(', ') : 'Something went wrong. Please try again.';
